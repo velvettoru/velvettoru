@@ -45,7 +45,7 @@
 <br> 
 
 <p align="center">
-$\text{\small\it\color{#91807a}{if you die,}}$  $\text{\small\it\color{#4f3d38}{no regrets.}}$ 
+$\text{\small\it\color{#91807a}{who’s the cute guy with the wide blue eyes,}}$  $\text{\small\it\color{#4f3d38}{and the big bad mm? likeee...}}$ 
 </p>
 
 <br> 
