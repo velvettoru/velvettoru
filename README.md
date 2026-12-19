@@ -3,9 +3,9 @@
 </p> 
 
 <p align="center">
- $\text{\small\it\color{#4f3d38}{without asking for anything, you placed your hand on my chest, }}$  
+ $\text{\small\it\color{#4f3d38}{satoru gojo, }}$  
 <br>
-$\text{\small\it\color{#91807a}{and bitterly smiled.}}$
+$\text{\small\it\color{#91807a}{my beloved.}}$
 </p> 
 
 <br>
