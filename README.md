@@ -3,7 +3,7 @@
 </p> 
 
 <p align="center">
- $\text{\small\it\color{#4f3d38}{i LOOOVVEEE satoru gojo, }}$  $\text{\small\it\color{#91807a}{fan since 2020 btw.}}$
+ $\text{\small\it\color{#4f3d38}{i LOOOVVEEE satoru gojo, }}$  $\text{\small\it\color{#91807a}{fan since 2020 btw /proud.}}$
 </p> 
 
 <br>
