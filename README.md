@@ -3,9 +3,7 @@
 </p> 
 
 <p align="center">
- $\text{\small\it\color{#4f3d38}{satoru gojo, }}$  
-<br>
-$\text{\small\it\color{#91807a}{my beloved.}}$
+ $\text{\small\it\color{#4f3d38}{satoru gojo, }}$  $\text{\small\it\color{#91807a}{my beloved.}}$
 </p> 
 
 <br>
